@@ -1,0 +1,82 @@
+[
+  {
+    "F": "What payment methods do you accept?",
+    "Q": "We accept credit/debit cards, UPI, net banking, wallets, and cash on delivery (COD) in selected locations."
+  },
+  {
+    "F": "How can I track my order?",
+    "Q": "You can track your order using the tracking link sent to your email/SMS or from the 'My Orders' section in your account."
+  },
+  {
+    "F": "How long does delivery take?",
+    "Q": "Delivery usually takes 2–7 business days depending on your location and product availability."
+  },
+  {
+    "F": "Can I cancel my order after placing it?",
+    "Q": "Yes, you can cancel your order before it is shipped from the 'My Orders' section."
+  },
+  {
+    "F": "What is your return policy?",
+    "Q": "Most products can be returned within 7–15 days of delivery if they are unused and in original packaging."
+  },
+  {
+    "F": "How do I initiate a return?",
+    "Q": "Go to 'My Orders', select the item, and click on 'Return' to start the process."
+  },
+  {
+    "F": "When will I get my refund?",
+    "Q": "Refunds are processed within 5–10 business days after the returned item is received and verified."
+  },
+  {
+    "F": "Do you offer free shipping?",
+    "Q": "Yes, free shipping is available on orders above a certain amount depending on ongoing offers."
+  },
+  {
+    "F": "Can I change my delivery address after ordering?",
+    "Q": "You can change your address only before the order is shipped by contacting support."
+  },
+  {
+    "F": "What if I receive a damaged product?",
+    "Q": "If you receive a damaged product, you can request a replacement or refund within the return window."
+  },
+  {
+    "F": "Do you deliver internationally?",
+    "Q": "Currently, we only deliver within selected domestic regions. International shipping is not available yet."
+  },
+  {
+    "F": "How do I contact customer support?",
+    "Q": "You can contact support via email, chat, or the helpline number available on our website."
+  },
+  {
+    "F": "Can I place a COD order?",
+    "Q": "Yes, COD is available for eligible pin codes and products."
+  },
+  {
+    "F": "Why was my order delayed?",
+    "Q": "Delays can occur due to high demand, weather conditions, or courier issues. You will be notified in such cases."
+  },
+  {
+    "F": "How do I apply a coupon code?",
+    "Q": "You can apply the coupon code at checkout in the 'Apply Coupon' section before payment."
+  },
+  {
+    "F": "Can I modify my order after placing it?",
+    "Q": "Order modifications are only possible before shipment and depend on product availability."
+  },
+  {
+    "F": "Is my payment information secure?",
+    "Q": "Yes, all transactions are encrypted and processed through secure payment gateways."
+  },
+  {
+    "F": "Do I need an account to place an order?",
+    "Q": "No, you can checkout as a guest, but creating an account helps you track orders easily."
+  },
+  {
+    "F": "What if an item is out of stock?",
+    "Q": "You can choose to get notified when the item is back in stock."
+  },
+  {
+    "F": "How do I reset my password?",
+    "Q": "Click on 'Forgot Password' on the login page and follow the instructions sent to your email."
+  }
+]
